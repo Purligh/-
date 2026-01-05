@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" type="text/css" href="Галерия.css">
+
+</head>
+
+<style>
+	
+
+</style>
+<body onload="getPics()">
+
+<div class="For-us-page">
+		<div class="header-text">
+			<h1>World Wide Fund for Nature Bulgaria</h1>
+			    <p id="sub">Защита на природните хабитати</p>
+		</div>
+		<div class="menu">
+			<div>
+				<a href="Home.html"><img class = "logo" alt = "Лого"src="https://1000logos.net/wp-content/uploads/2021/04/WWF-logo.png " href="Home.html"></a>
+			</div>
+			<ul class="menu-items">
+				<li><a href="Home.html">Начало</a></li>
+				<li><a href="За_нас.html">За нас</a></li>
+				<li><a href="Новини.html">Новини</a></li>
+				<li><a href="Контакти.html">Контакти</a></li>
+				<li><a href="Галерия.html">Галерия</a></li>
+			</ul>
+		</div>
+		 <div class="for-us">
+		 	<div>
+		 		<h2>Галерия</h2>
+		 	</div>
+
+ <div class="container">
+ 	<div class="gallery">
+		   <div class="flex">
+		 	  <div>
+			  	<img class="images" src="images/wwfcmsprodimagesBrown_Bear_o.2e16d0ba.fill-1200x630-c100.jpg">
+			  </div>
+			  <div>
+			  	<img class="images" src="images/1000_F_230671826_yWGwklFY6XBxXyFWvSmcKIqJxF8h5kGu.jpg">
+			  </div>
+		   </div>
+		   <div class="flex">
+			  <div>
+			  	<img class="images" src="images/Lima3.png">
+			  </div>
+			  <div>
+			  	<img class="images" src="images/header-porpoise-clicks.jpg">
+			  </div>
+           </div>
+           <div class="flex ">
+			  <div>
+			  	<img class="images" src="images/Chamois.png">
+			  </div>
+			  <div>
+			  	<img class="images" src="images/Red+Deer+(1).png">
+			  </div>
+  		   </div>
+  		   <div class="flex ">
+			  <div>
+			  	<img class="images" src="images/Parnassius_phoebus_MHNT_CUT_2013_3_6_Arvieux_female_dos.jpg">
+			  </div>
+			  <div>
+			  	<img class="images" src="images/652893.jpg">
+			  </div>
+		 </div>
+	</div>
+</div>
+<div id="fullpage" onclick="this.style.display='none';"></div>
+
+
+
+
+		 
+		<div class="footer">
+			  <div class="footer-title">
+			<h3>Бързи връзки</h3>
+			  </div>
+
+			   <div>
+			<ul>
+				<li><a href="За_нас.html">За нас</a></li>
+				<li><a href="Новини.html">Новини</a></li>
+				<li><a href="Контакти">Контакти</a></li>
+				<li><a href="Галерия.html">Галерия</a></li>
+				<li><a href="Вход.html">Вход</a></li>
+			</ul>
+			  </div>
+
+			  <div>
+			  	
+			  </div>
+
+			<div class="Social-Media">
+				<div class="icons flex">
+					<i class="fa-brands fa-square-facebook" style="font-size:36px"></i>
+					<i class="fa-brands fa-square-x-twitter" style="font-size:36px"></i>
+					<i class="fa-brands fa-instagram" style="font-size:36px"></i>
+					<i class="fa-brands fa-youtube" style="font-size:36px"></i>
+				</div>
+			</div>
+
+			<div class="Partners">
+				<img class="partners-image" src="images/Ikea_logo.svg.png">
+
+				<img class="partners-image" src="images/coca-cola-logo-on-vibrant-600nw-2524254995.png">
+
+				<img class="partners-image" src="images/images.jfif">
+
+				<img class="partners-image" src="images/lidl_logo_png--1000x1000-_806226.png">
+
+				<img class="partners-image" src="images/ubb_logos_bg__806186.png">
+			</div>
+
+
+
+
+		</div>
+<script>
+	// Source - https://stackoverflow.com/a
+// Posted by A Haworth
+// Retrieved 2026-01-05, License - CC BY-SA 4.0
+
+function getPics() {} //just for this demo
+const imgs = document.querySelectorAll('.gallery img');
+const fullPage = document.querySelector('#fullpage');
+
+imgs.forEach(img => {
+  img.addEventListener('click', function() {
+    fullPage.style.backgroundImage = 'url(' + img.src + ')';
+    fullPage.style.display = 'block';
+  });
+});
+</script>
+</body>
+</html>
